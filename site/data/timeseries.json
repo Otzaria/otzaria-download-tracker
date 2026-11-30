@@ -4008,6 +4008,36 @@
           "delta": 590
         }
       }
+    },
+    {
+      "date": "2026-11-30",
+      "collected_at": "2026-11-30T00:45:57Z",
+      "totals": {
+        "tracked_downloads": 229929,
+        "by_source": {
+          "sivan22": 50086,
+          "otzaria": 123647,
+          "seforim": 56196
+        },
+        "by_category": {
+          "app": 173733,
+          "library": 15383,
+          "delta": 40813
+        }
+      },
+      "changes": {
+        "tracked_downloads": 2697,
+        "by_source": {
+          "sivan22": 5,
+          "otzaria": 1682,
+          "seforim": 1010
+        },
+        "by_category": {
+          "app": 1687,
+          "library": 5,
+          "delta": 1005
+        }
+      }
     }
   ],
   "historical_assets": {

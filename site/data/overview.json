@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-11-30T00:45:57Z",
+  "collected_at": "2026-12-01T00:58:58Z",
   "notice_he": "Y-PLONI/otzaria הועבר אל Otzaria/otzaria ואינו נספר כמקור נפרד.",
   "sources": [
     {
@@ -22,22 +22,22 @@
       "repository": "Otzaria/SeforimLibrary",
       "label_he": "ספריית הספרים",
       "url": "https://github.com/Otzaria/SeforimLibrary/releases",
-      "release_count": 140
+      "release_count": 141
     }
   ],
   "summary": {
-    "tracked_downloads": 229929,
+    "tracked_downloads": 231689,
     "by_source": {
-      "sivan22": 50086,
-      "otzaria": 123647,
-      "seforim": 56196
+      "sivan22": 50095,
+      "otzaria": 124659,
+      "seforim": 56935
     },
     "by_category": {
-      "app": 173733,
-      "library": 15383,
-      "delta": 40813
+      "app": 174754,
+      "library": 15400,
+      "delta": 41535
     },
-    "release_count": 576,
+    "release_count": 577,
     "asset_count": 3025
   },
   "featured_release": {
@@ -53,7 +53,7 @@
         "id": 703113233,
         "name": "Otzaria-Download-Assistant-windows.exe",
         "category": "app",
-        "downloads": 4633,
+        "downloads": 4828,
         "size": 8560877,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/Otzaria-Download-Assistant-windows.exe"
@@ -62,7 +62,7 @@
         "id": 703201758,
         "name": "otzaria-release-manifest.json",
         "category": "app",
-        "downloads": 3837,
+        "downloads": 4001,
         "size": 22007,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-release-manifest.json"
@@ -71,7 +71,7 @@
         "id": 703146103,
         "name": "otzaria-0.9.98-windows.exe",
         "category": "app",
-        "downloads": 3622,
+        "downloads": 3782,
         "size": 62453618,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows.exe"
@@ -80,7 +80,7 @@
         "id": 703113727,
         "name": "otzaria-0.9.98-windows-full.exe.part-000",
         "category": "app",
-        "downloads": 2549,
+        "downloads": 2657,
         "size": 1992294400,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-000"
@@ -89,7 +89,7 @@
         "id": 703116164,
         "name": "otzaria-0.9.98-windows-full.exe.part-001",
         "category": "app",
-        "downloads": 1505,
+        "downloads": 1571,
         "size": 670348444,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-001"
@@ -98,7 +98,7 @@
         "id": 703146512,
         "name": "otzaria-0.9.98-windows_arm64.exe",
         "category": "app",
-        "downloads": 884,
+        "downloads": 919,
         "size": 60757259,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows_arm64.exe"
@@ -107,7 +107,7 @@
         "id": 703147470,
         "name": "otzaria-update-windows-x64-0.9.98.2_807-to-0.9.98.3_809.zip",
         "category": "app",
-        "downloads": 861,
+        "downloads": 866,
         "size": 11012170,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-windows-x64-0.9.98.2_807-to-0.9.98.3_809.zip"
@@ -116,7 +116,7 @@
         "id": 703147685,
         "name": "otzaria-update-windows-x64-0.9.98_801-to-0.9.98.3_809.zip",
         "category": "app",
-        "downloads": 756,
+        "downloads": 774,
         "size": 25819745,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-windows-x64-0.9.98_801-to-0.9.98.3_809.zip"
@@ -125,25 +125,16 @@
         "id": 703098241,
         "name": "app-release.apk",
         "category": "app",
-        "downloads": 513,
+        "downloads": 570,
         "size": 108738427,
         "content_type": "application/vnd.android.package-archive",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/app-release.apk"
       },
       {
-        "id": 703132489,
-        "name": "otzaria-0.9.98-library.tar.zst.part-000",
-        "category": "app",
-        "downloads": 219,
-        "size": 1992294400,
-        "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.part-000"
-      },
-      {
         "id": 703134723,
         "name": "otzaria-macos.zip",
         "category": "app",
-        "downloads": 217,
+        "downloads": 267,
         "size": 102831750,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-macos.zip"
@@ -152,16 +143,25 @@
         "id": 703096313,
         "name": "otzaria-0.9.98+99803-99803.x86_64.rpm",
         "category": "app",
-        "downloads": 200,
+        "downloads": 260,
         "size": 154063777,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98%2B99803-99803.x86_64.rpm"
       },
       {
+        "id": 703132489,
+        "name": "otzaria-0.9.98-library.tar.zst.part-000",
+        "category": "app",
+        "downloads": 223,
+        "size": 1992294400,
+        "content_type": "application/octet-stream",
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.part-000"
+      },
+      {
         "id": 703129753,
         "name": "Otzaria-Download-Assistant-macos.zip",
         "category": "app",
-        "downloads": 136,
+        "downloads": 144,
         "size": 7549862,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/Otzaria-Download-Assistant-macos.zip"
@@ -170,7 +170,7 @@
         "id": 703118197,
         "name": "otzaria-0.9.98-windows_arm64-full.exe.part-000",
         "category": "app",
-        "downloads": 125,
+        "downloads": 126,
         "size": 1992294400,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows_arm64-full.exe.part-000"
@@ -179,7 +179,7 @@
         "id": 703136384,
         "name": "otzaria-0.9.98-library.tar.zst.part-001",
         "category": "app",
-        "downloads": 121,
+        "downloads": 123,
         "size": 513950788,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.part-001"
@@ -188,7 +188,7 @@
         "id": 703107518,
         "name": "otzaria-0.9.98+99803-linux.deb",
         "category": "app",
-        "downloads": 104,
+        "downloads": 110,
         "size": 112788296,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98%2B99803-linux.deb"
@@ -197,7 +197,7 @@
         "id": 703113329,
         "name": "otzaria-0.9.98-windows-full.exe.manifest.json",
         "category": "app",
-        "downloads": 86,
+        "downloads": 88,
         "size": 636,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.manifest.json"
@@ -206,7 +206,7 @@
         "id": 703088112,
         "name": "Otzaria-Download-Assistant-linux-x64.tar.gz",
         "category": "app",
-        "downloads": 81,
+        "downloads": 84,
         "size": 5496264,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/Otzaria-Download-Assistant-linux-x64.tar.gz"
@@ -215,7 +215,7 @@
         "id": 703134476,
         "name": "otzaria-macos.dmg",
         "category": "app",
-        "downloads": 81,
+        "downloads": 84,
         "size": 102616029,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-macos.dmg"
@@ -224,19 +224,37 @@
         "id": 703143868,
         "name": "otzaria-android-full-part2.zip",
         "category": "app",
-        "downloads": 79,
+        "downloads": 81,
         "size": 1992296342,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-android-full-part2.zip"
       },
       {
+        "id": 703129314,
+        "name": "otzaria-0.9.98-library-index.tar.zst.part-000",
+        "category": "app",
+        "downloads": 68,
+        "size": 1984720465,
+        "content_type": "application/octet-stream",
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library-index.tar.zst.part-000"
+      },
+      {
         "id": 703121569,
         "name": "otzaria-0.9.98-windows_arm64-full.exe.part-001",
         "category": "app",
-        "downloads": 67,
+        "downloads": 68,
         "size": 666615070,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows_arm64-full.exe.part-001"
+      },
+      {
+        "id": 703145535,
+        "name": "otzaria-android-full-part3.zip",
+        "category": "app",
+        "downloads": 67,
+        "size": 1984722419,
+        "content_type": "application/octet-stream",
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-android-full-part3.zip"
       },
       {
         "id": 703096966,
@@ -248,28 +266,10 @@
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98%2B99803-linux-arm64.deb"
       },
       {
-        "id": 703129314,
-        "name": "otzaria-0.9.98-library-index.tar.zst.part-000",
-        "category": "app",
-        "downloads": 65,
-        "size": 1984720465,
-        "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library-index.tar.zst.part-000"
-      },
-      {
-        "id": 703145535,
-        "name": "otzaria-android-full-part3.zip",
-        "category": "app",
-        "downloads": 65,
-        "size": 1984722419,
-        "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-android-full-part3.zip"
-      },
-      {
         "id": 703153520,
         "name": "otzaria-linux-full.tar.zst.part-000",
         "category": "app",
-        "downloads": 62,
+        "downloads": 64,
         "size": 1992294400,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-linux-full.tar.zst.part-000"
@@ -278,7 +278,7 @@
         "id": 703142652,
         "name": "otzaria-android-full-part1.zip",
         "category": "app",
-        "downloads": 61,
+        "downloads": 63,
         "size": 622692953,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-android-full-part1.zip"
@@ -287,7 +287,7 @@
         "id": 703130105,
         "name": "otzaria-macos-full.tar.zst.part-000",
         "category": "app",
-        "downloads": 58,
+        "downloads": 63,
         "size": 1992294400,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-macos-full.tar.zst.part-000"
@@ -296,34 +296,34 @@
         "id": 703147384,
         "name": "otzaria-update-windows-x64-0.9.98.2_807-to-0.9.98.3_809-files.zip",
         "category": "app",
-        "downloads": 48,
+        "downloads": 49,
         "size": 26125044,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-windows-x64-0.9.98.2_807-to-0.9.98.3_809-files.zip"
       },
       {
-        "id": 703156295,
-        "name": "otzaria-linux-full.tar.zst.part-001",
-        "category": "app",
-        "downloads": 44,
-        "size": 649390318,
-        "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-linux-full.tar.zst.part-001"
-      },
-      {
         "id": 703087168,
         "name": "Otzaria-Download-Assistant-linux-arm64.tar.gz",
         "category": "app",
-        "downloads": 42,
+        "downloads": 47,
         "size": 5491919,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/Otzaria-Download-Assistant-linux-arm64.tar.gz"
       },
       {
+        "id": 703156295,
+        "name": "otzaria-linux-full.tar.zst.part-001",
+        "category": "app",
+        "downloads": 46,
+        "size": 649390318,
+        "content_type": "application/octet-stream",
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-linux-full.tar.zst.part-001"
+      },
+      {
         "id": 703133577,
         "name": "otzaria-macos-full.tar.zst.part-001",
         "category": "app",
-        "downloads": 40,
+        "downloads": 43,
         "size": 570074736,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-macos-full.tar.zst.part-001"
@@ -332,7 +332,7 @@
         "id": 703147566,
         "name": "otzaria-update-windows-x64-0.9.98_801-to-0.9.98.3_809-files.zip",
         "category": "app",
-        "downloads": 35,
+        "downloads": 36,
         "size": 43546513,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-windows-x64-0.9.98_801-to-0.9.98.3_809-files.zip"
@@ -374,6 +374,15 @@
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-macos-universal-0.9.98_801-to-0.9.98.3_809.zip"
       },
       {
+        "id": 703129049,
+        "name": "assemble_split_asset.ps1",
+        "category": "app",
+        "downloads": 17,
+        "size": 2814,
+        "content_type": "application/octet-stream",
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/assemble_split_asset.ps1"
+      },
+      {
         "id": 703117464,
         "name": "otzaria-0.9.98-windows_arm64-full.exe.manifest.json",
         "category": "app",
@@ -383,13 +392,13 @@
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows_arm64-full.exe.manifest.json"
       },
       {
-        "id": 703129049,
-        "name": "assemble_split_asset.ps1",
+        "id": 703132364,
+        "name": "otzaria-0.9.98-library.tar.zst.manifest.json",
         "category": "app",
         "downloads": 16,
-        "size": 2814,
+        "size": 613,
         "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/assemble_split_asset.ps1"
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.manifest.json"
       },
       {
         "id": 703122673,
@@ -399,15 +408,6 @@
         "size": 1992294400,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-linux-full-arm64.tar.zst.part-000"
-      },
-      {
-        "id": 703132364,
-        "name": "otzaria-0.9.98-library.tar.zst.manifest.json",
-        "category": "app",
-        "downloads": 15,
-        "size": 613,
-        "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.manifest.json"
       },
       {
         "id": 703117197,
@@ -428,6 +428,15 @@
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-linux-full-arm64.tar.zst.part-001"
       },
       {
+        "id": 703129131,
+        "name": "otzaria-0.9.98-library-index.tar.zst.manifest.json",
+        "category": "app",
+        "downloads": 13,
+        "size": 447,
+        "content_type": "application/octet-stream",
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library-index.tar.zst.manifest.json"
+      },
+      {
         "id": 703123321,
         "name": "otzaria-windows_arm64.zip",
         "category": "app",
@@ -435,15 +444,6 @@
         "size": 63234020,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-windows_arm64.zip"
-      },
-      {
-        "id": 703129131,
-        "name": "otzaria-0.9.98-library-index.tar.zst.manifest.json",
-        "category": "app",
-        "downloads": 12,
-        "size": 447,
-        "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library-index.tar.zst.manifest.json"
       },
       {
         "id": 703117110,
@@ -455,22 +455,22 @@
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-app-files-windows-x64.json"
       },
       {
-        "id": 703129094,
-        "name": "assemble_split_asset.sh",
-        "category": "app",
-        "downloads": 9,
-        "size": 1690,
-        "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/assemble_split_asset.sh"
-      },
-      {
         "id": 703129861,
         "name": "otzaria-macos-full.tar.zst.manifest.json",
         "category": "app",
-        "downloads": 9,
+        "downloads": 11,
         "size": 601,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-macos-full.tar.zst.manifest.json"
+      },
+      {
+        "id": 703129094,
+        "name": "assemble_split_asset.sh",
+        "category": "app",
+        "downloads": 10,
+        "size": 1690,
+        "content_type": "application/octet-stream",
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/assemble_split_asset.sh"
       },
       {
         "id": 703146995,
@@ -662,6 +662,6 @@
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-windows-arm64-0.9.98_801-to-0.9.98.3_809-files.zip"
       }
     ],
-    "downloads": 21612
+    "downloads": 22594
   }
 }

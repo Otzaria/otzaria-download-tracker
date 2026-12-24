@@ -19,6 +19,7 @@ from scripts.collect_downloads import (
     calculate_changes,
     collect,
     last_24_hours,
+    last_full_day,
     merge_traffic,
     previous_snapshot,
     release_channel,
@@ -342,6 +343,15 @@ class Last24HoursTests(unittest.TestCase):
     def test_is_withheld_until_the_window_is_covered(self):
         intervals = [self.interval("2026-01-01T12:00:00Z", "2026-01-02T00:00:00Z", 10)]
         self.assertIsNone(last_24_hours(intervals, "2026-01-02T00:00:00Z"))
+
+    def test_full_day_follows_the_israel_calendar_and_holds_all_day(self):
+        intervals = [
+            self.interval("2025-12-31T22:00:00Z", "2026-01-01T22:00:00Z", 100),
+            self.interval("2026-01-01T22:00:00Z", "2026-01-02T12:00:00Z", 999),
+        ]
+        for collected_at in ("2026-01-01T22:17:00Z", "2026-01-02T12:00:00Z"):
+            result = last_full_day(intervals, collected_at)
+            self.assertEqual((result["date"], result["by_category"]["app"]), ("2026-01-01", 100))
 
 
 if __name__ == "__main__":

@@ -82,8 +82,19 @@
           <aside class="hero-signal" aria-labelledby="signal-title">
             <p id="signal-title" data-i18n="hero.signalTitle">הורדות התוכנה</p>
             <strong id="hero-total" class="loading-value" aria-live="polite">—</strong>
-            <span id="hero-delta" class="hero-delta" hidden><span class="material-symbols" aria-hidden="true">trending_up</span> <span id="hero-delta-text"></span></span>
             <p class="hero-signal-note" data-i18n="hero.signalNote">המתקינים של אוצריא, בשני המאגרים יחד</p>
+            <dl class="hero-recent" id="hero-recent" hidden>
+              <div class="hero-recent-item" id="hero-last-24h" hidden>
+                <dt><span class="material-symbols" aria-hidden="true">schedule</span> <span data-i18n="hero.last24h">24 השעות האחרונות</span></dt>
+                <dd class="hero-recent-value"><bdi dir="ltr"></bdi></dd>
+                <dd class="hero-recent-note" data-i18n="hero.last24hNote"></dd>
+              </div>
+              <div class="hero-recent-item" id="hero-last-day" hidden>
+                <dt><span class="material-symbols" aria-hidden="true">today</span> <span data-i18n="hero.lastDay">יממה מלאה</span></dt>
+                <dd class="hero-recent-value"><bdi dir="ltr"></bdi></dd>
+                <dd class="hero-recent-note"></dd>
+              </div>
+            </dl>
             <dl class="hero-secondary">
               <div>
                 <dt data-i18n="hero.library">הספרייה המלאה</dt>

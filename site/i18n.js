@@ -63,7 +63,9 @@
         "סך כל הקבצים שנמדדו: {downloads} הורדות בשלוש המשפחות יחד · {releases} גרסאות · {assets} קבצים",
       "hero.updated": "עדכון אחרון",
       "hero.updatedLoading": "טוען נתונים…",
-      "hero.deltaText": "+{count} הורדות תוכנה ב־24 השעות האחרונות",
+      "hero.last24h": "24 השעות האחרונות",
+      "hero.last24hNote": "מתעדכן כל שעתיים",
+      "hero.lastDay": "יממה מלאה",
 
       /* ---------- Key metrics ---------- */
       "metrics.aria": "מדדים מרכזיים",
@@ -366,7 +368,9 @@
       "hero.scope": "All tracked files: {downloads} downloads across the three families · {releases} releases · {assets} files",
       "hero.updated": "Last updated",
       "hero.updatedLoading": "Loading data…",
-      "hero.deltaText": "+{count} app downloads in the last 24 hours",
+      "hero.last24h": "Last 24 hours",
+      "hero.last24hNote": "Updated every two hours",
+      "hero.lastDay": "Full day",
 
       /* ---------- Key metrics ---------- */
       "metrics.aria": "Key metrics",

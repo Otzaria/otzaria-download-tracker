@@ -21,9 +21,14 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
+from zoneinfo import ZoneInfo
 
 
 API_ROOT = "https://api.github.com"
+# "Yesterday" on the dashboard is a calendar day where most users are.
+LOCAL_TIMEZONE = ZoneInfo("Asia/Jerusalem")
+# Long enough to cover the whole previous calendar day at any time of today.
+RECENT_RETENTION = timedelta(hours=72)
 SCHEMA_VERSION = 1
 TRACKED_CATEGORIES = ("app", "library", "delta")
 APP_SOURCES = ("otzaria", "sivan22")
@@ -326,9 +331,9 @@ def update_recent_intervals(
     previous_latest: dict[str, Any] | None,
     latest: dict[str, Any],
 ) -> list[dict[str, Any]]:
-    """Append the gains since the previous run and drop intervals older than 24h."""
+    """Append the gains since the previous run and drop expired intervals."""
     end = latest["collected_at"]
-    cutoff = parse_timestamp(end) - timedelta(hours=24)
+    cutoff = parse_timestamp(end) - RECENT_RETENTION
     kept = [item for item in intervals if cutoff < parse_timestamp(item["to"]) < parse_timestamp(end)]
     if previous_latest and parse_timestamp(previous_latest["collected_at"]) < parse_timestamp(end):
         date = end[:10]
@@ -337,14 +342,14 @@ def update_recent_intervals(
     return kept
 
 
-def last_24_hours(intervals: list[dict[str, Any]], collected_at: str) -> dict[str, Any] | None:
-    """Gains over a rolling 24h window, or None while the data does not cover it.
+def window_gains(
+    intervals: list[dict[str, Any]], cutoff: datetime, end: datetime
+) -> dict[str, Any] | None:
+    """Gains between two moments, or None while the data does not cover them.
 
-    Scheduled runs are never exactly on time, so the interval that straddles the
-    start of the window contributes in proportion to its overlap.
+    Scheduled runs are never exactly on time, so an interval that straddles an
+    edge of the window contributes in proportion to its overlap.
     """
-    end = parse_timestamp(collected_at)
-    cutoff = end - timedelta(hours=24)
     by_source = {source.id: 0.0 for source in SOURCES}
     by_category = {category: 0.0 for category in TRACKED_CATEGORIES}
     covered = 0.0
@@ -359,7 +364,7 @@ def last_24_hours(intervals: list[dict[str, Any]], collected_at: str) -> dict[st
             for name in totals:
                 totals[name] += item["changes"][key].get(name, 0) * share
 
-    if covered < 23 * 3600:
+    if covered < (end - cutoff).total_seconds() - 3600:
         return None
     rounded = {name: round(value) for name, value in by_category.items()}
     return {
@@ -367,6 +372,24 @@ def last_24_hours(intervals: list[dict[str, Any]], collected_at: str) -> dict[st
         "by_source": {name: round(value) for name, value in by_source.items()},
         "by_category": rounded,
     }
+
+
+def last_24_hours(intervals: list[dict[str, Any]], collected_at: str) -> dict[str, Any] | None:
+    end = parse_timestamp(collected_at)
+    return window_gains(intervals, end - timedelta(hours=24), end)
+
+
+def last_full_day(intervals: list[dict[str, Any]], collected_at: str) -> dict[str, Any] | None:
+    """Gains of the previous local calendar day; the value changes once a day."""
+    today = parse_timestamp(collected_at).astimezone(LOCAL_TIMEZONE).date()
+    day = today - timedelta(days=1)
+    # Converted to UTC so that 23h and 25h daylight-saving days measure correctly.
+    start, end = (
+        datetime(value.year, value.month, value.day, tzinfo=LOCAL_TIMEZONE).astimezone(timezone.utc)
+        for value in (day, today)
+    )
+    gains = window_gains(intervals, start, end)
+    return None if gains is None else {"date": day.isoformat(), **gains}
 
 
 def update_timeseries(
@@ -812,6 +835,7 @@ def collect(output_dir: Path, readme_path: Path, archive_dir: Path) -> dict[str,
     recent = update_recent_intervals(recent, previous_latest, latest)
     overview = build_overview(latest)
     overview["last_24h"] = last_24_hours(recent, latest["collected_at"])
+    overview["last_day"] = last_full_day(recent, latest["collected_at"])
 
     history_dir = output_dir / "history"
     date = collected_at.date().isoformat()

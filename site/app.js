@@ -14,6 +14,7 @@ let compactFormat;
 let dateFormat;
 let dateTimeFormat;
 let snapshotDateFormat;
+let dayFormat;
 let relativeTimeFormat;
 let percentFormat;
 
@@ -26,6 +27,7 @@ function buildFormatters() {
   snapshotDateFormat = new Intl.DateTimeFormat(dateLocale, {
     day: "numeric", month: "short", year: "numeric", timeZone: "UTC",
   });
+  dayFormat = new Intl.DateTimeFormat(dateLocale, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
   dateTimeFormat = new Intl.DateTimeFormat(dateLocale, {
     day: "numeric",
     month: "short",
@@ -2076,15 +2078,22 @@ function loadChartLibrary() {
   return state.chartLibraryPromise;
 }
 
+/** The two recent-gain tiles beside the software headline, so both count the
+ * software family only — not the mixed tracked_downloads total. */
 function updateRecentChange() {
-  // The badge sits next to the software headline, so it must count the software
-  // family only — not the mixed tracked_downloads total.
-  const recentChange = state.overview?.last_24h?.by_category?.app || 0;
-  const deltaWrap = $("#hero-delta");
-  deltaWrap.hidden = recentChange <= 0;
-  if (recentChange > 0) {
-    $("#hero-delta-text").textContent = t("hero.deltaText", { count: formatNumber(recentChange) });
-  }
+  const tiles = [
+    ["#hero-last-24h", state.overview?.last_24h],
+    ["#hero-last-day", state.overview?.last_day],
+  ];
+  tiles.forEach(([selector, gains]) => {
+    const tile = $(selector);
+    const count = gains?.by_category?.app;
+    tile.hidden = count === undefined;
+    if (tile.hidden) return;
+    $(".hero-recent-value bdi", tile).textContent = `+${formatNumber(count)}`;
+    if (gains.date) $(".hero-recent-note", tile).textContent = dayFormat.format(Date.parse(gains.date));
+  });
+  $("#hero-recent").hidden = tiles.every(([selector]) => $(selector).hidden);
 }
 
 async function ensureStatsReady() {

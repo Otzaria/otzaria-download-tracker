@@ -63,7 +63,7 @@
         "סך כל הקבצים שנמדדו: {downloads} הורדות בשלוש המשפחות יחד · {releases} גרסאות · {assets} קבצים",
       "hero.updated": "עדכון אחרון",
       "hero.updatedLoading": "טוען נתונים…",
-      "hero.deltaText": "+{count} הורדות תוכנה מהסריקה היומית האחרונה",
+      "hero.deltaText": "+{count} הורדות תוכנה ב־24 השעות האחרונות",
 
       /* ---------- Key metrics ---------- */
       "metrics.aria": "מדדים מרכזיים",
@@ -277,7 +277,7 @@
       "footer.raw": "נתונים גולמיים",
       "footer.license": "רישיון MIT",
       "footer.site": "אתר אוצריא",
-      "footer.note": "מתעדכן אוטומטית מדי יום מנתונים ציבוריים של GitHub API",
+      "footer.note": "מתעדכן אוטומטית כל שעתיים מנתונים ציבוריים של GitHub API",
 
       /* ---------- Shared labels ---------- */
       "family.app": "הורדות התוכנה",
@@ -329,7 +329,7 @@
       "meta.description":
         "A tracker for Otzaria downloads: the latest stable release for every operating system, live statistics and a timeline of the available GitHub releases.",
       "meta.ogTitle": "Otzaria Download Tracker",
-      "meta.ogDescription": "Download the latest version of Otzaria and explore the full download statistics — updated daily.",
+      "meta.ogDescription": "Download the latest version of Otzaria and explore the full download statistics — updated every two hours.",
       "meta.ogLocale": "en_US",
 
       /* ---------- Header ---------- */
@@ -352,7 +352,7 @@
       "lang.en": "English",
 
       /* ---------- Hero ---------- */
-      "hero.eyebrow": "GitHub Releases data · updated daily",
+      "hero.eyebrow": "GitHub Releases data · updated every two hours",
       "hero.title": "Every Otzaria download, in one place.",
       "hero.lead": "A community-run, unofficial dashboard that gathers Otzaria's download figures from GitHub.",
       "hero.about": "Otzaria — a free Torah library for every platform.",
@@ -366,7 +366,7 @@
       "hero.scope": "All tracked files: {downloads} downloads across the three families · {releases} releases · {assets} files",
       "hero.updated": "Last updated",
       "hero.updatedLoading": "Loading data…",
-      "hero.deltaText": "+{count} app downloads since the last daily scan",
+      "hero.deltaText": "+{count} app downloads in the last 24 hours",
 
       /* ---------- Key metrics ---------- */
       "metrics.aria": "Key metrics",
@@ -588,7 +588,7 @@
       "footer.raw": "Raw data",
       "footer.license": "MIT licence",
       "footer.site": "Otzaria website",
-      "footer.note": "Updated automatically every day from public GitHub API data",
+      "footer.note": "Updated automatically every two hours from public GitHub API data",
 
       /* ---------- Shared labels ---------- */
       "family.app": "App downloads",

@@ -18,6 +18,7 @@ from scripts.collect_downloads import (
     build_snapshot,
     calculate_changes,
     collect,
+    last_24_hours,
     merge_traffic,
     previous_snapshot,
     release_channel,
@@ -322,6 +323,25 @@ class OverviewTests(unittest.TestCase):
         self.assertEqual(overview["summary"]["by_source"]["sivan22"], 10)
         self.assertEqual(overview["summary"]["by_source"]["otzaria"], 20)
         self.assertNotIn("releases", overview)
+
+
+class Last24HoursTests(unittest.TestCase):
+    @staticmethod
+    def interval(start, stop, app):
+        changes = {"by_source": {"otzaria": app}, "by_category": {"app": app}}
+        return {"from": start, "to": stop, "changes": changes}
+
+    def test_prorates_the_interval_that_straddles_the_window(self):
+        intervals = [
+            self.interval("2026-01-01T00:00:00Z", "2026-01-01T02:00:00Z", 100),
+            self.interval("2026-01-01T02:00:00Z", "2026-01-02T01:00:00Z", 230),
+        ]
+        result = last_24_hours(intervals, "2026-01-02T01:00:00Z")
+        self.assertEqual(result["by_category"]["app"], 280)
+
+    def test_is_withheld_until_the_window_is_covered(self):
+        intervals = [self.interval("2026-01-01T12:00:00Z", "2026-01-02T00:00:00Z", 10)]
+        self.assertIsNone(last_24_hours(intervals, "2026-01-02T00:00:00Z"))
 
 
 if __name__ == "__main__":

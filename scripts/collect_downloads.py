@@ -18,7 +18,7 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -314,6 +314,58 @@ def calculate_changes(
         "tracked_downloads": sum(by_category.values()),
         "by_source": by_source,
         "by_category": by_category,
+    }
+
+
+def parse_timestamp(value: str) -> datetime:
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+
+def update_recent_intervals(
+    intervals: list[dict[str, Any]],
+    previous_latest: dict[str, Any] | None,
+    latest: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Append the gains since the previous run and drop intervals older than 24h."""
+    end = latest["collected_at"]
+    cutoff = parse_timestamp(end) - timedelta(hours=24)
+    kept = [item for item in intervals if cutoff < parse_timestamp(item["to"]) < parse_timestamp(end)]
+    if previous_latest and parse_timestamp(previous_latest["collected_at"]) < parse_timestamp(end):
+        date = end[:10]
+        changes = calculate_changes(build_snapshot(latest, date), build_snapshot(previous_latest, date))
+        kept.append({"from": previous_latest["collected_at"], "to": end, "changes": changes})
+    return kept
+
+
+def last_24_hours(intervals: list[dict[str, Any]], collected_at: str) -> dict[str, Any] | None:
+    """Gains over a rolling 24h window, or None while the data does not cover it.
+
+    Scheduled runs are never exactly on time, so the interval that straddles the
+    start of the window contributes in proportion to its overlap.
+    """
+    end = parse_timestamp(collected_at)
+    cutoff = end - timedelta(hours=24)
+    by_source = {source.id: 0.0 for source in SOURCES}
+    by_category = {category: 0.0 for category in TRACKED_CATEGORIES}
+    covered = 0.0
+    for item in intervals:
+        start, stop = parse_timestamp(item["from"]), parse_timestamp(item["to"])
+        overlap = (min(stop, end) - max(start, cutoff)).total_seconds()
+        if overlap <= 0:
+            continue
+        share = overlap / (stop - start).total_seconds()
+        covered += overlap
+        for totals, key in ((by_source, "by_source"), (by_category, "by_category")):
+            for name in totals:
+                totals[name] += item["changes"][key].get(name, 0) * share
+
+    if covered < 23 * 3600:
+        return None
+    rounded = {name: round(value) for name, value in by_category.items()}
+    return {
+        "tracked_downloads": sum(rounded.values()),
+        "by_source": {name: round(value) for name, value in by_source.items()},
+        "by_category": rounded,
     }
 
 
@@ -753,6 +805,14 @@ def collect(output_dir: Path, readme_path: Path, archive_dir: Path) -> dict[str,
     extra_raw = fetch_extra_sources(token)
     latest = build_latest(raw, collected_at)
 
+    latest_path = output_dir / "latest.json"
+    previous_latest = read_json(latest_path) if latest_path.exists() else None
+    recent_path = archive_dir / "recent.json"
+    recent = read_json(recent_path)["intervals"] if recent_path.exists() else []
+    recent = update_recent_intervals(recent, previous_latest, latest)
+    overview = build_overview(latest)
+    overview["last_24h"] = last_24_hours(recent, latest["collected_at"])
+
     history_dir = output_dir / "history"
     date = collected_at.date().isoformat()
     snapshot = build_snapshot(latest, date)
@@ -763,8 +823,9 @@ def collect(output_dir: Path, readme_path: Path, archive_dir: Path) -> dict[str,
     timeseries = update_timeseries(timeseries_path, snapshot, changes)
     registry = update_archive(archive_dir, raw, extra_raw, previous, date, latest["collected_at"], token)
     timeseries["historical_assets"] = build_historical_assets(registry)
-    write_json(output_dir / "latest.json", latest)
-    write_json(output_dir / "overview.json", build_overview(latest))
+    write_json(latest_path, latest)
+    write_json(output_dir / "overview.json", overview)
+    write_json(recent_path, {"schema_version": ARCHIVE_SCHEMA_VERSION, "intervals": recent}, compact=True)
     write_json(history_dir / f"{date}.json", snapshot, compact=True)
     write_json(timeseries_path, timeseries)
     update_readme(readme_path, latest, timeseries)

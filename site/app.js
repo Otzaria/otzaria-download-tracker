@@ -333,7 +333,6 @@ async function applyLanguageToUI() {
     renderMetrics();
     renderDownloadGrid();
   }
-  if (state.timeseries) updateRecentChange();
   renderRankedReleaseScope();
   if (state.releasesReady) renderReleases();
   if (state.statsReady) {
@@ -380,8 +379,7 @@ function renderMetrics() {
   $("#hero-library").textContent = formatNumber(summary.by_category.library);
   $("#hero-delta-total").textContent = formatNumber(summary.by_category.delta);
 
-  const deltaWrap = $("#hero-delta");
-  deltaWrap.hidden = true;
+  updateRecentChange();
 
   const updatedDate = new Date(state.overview.collected_at);
   const updatedElement = $("#updated-at");
@@ -2079,10 +2077,9 @@ function loadChartLibrary() {
 }
 
 function updateRecentChange() {
-  const last = state.timeseries?.points?.at(-1);
   // The badge sits next to the software headline, so it must count the software
   // family only — not the mixed tracked_downloads total.
-  const recentChange = last?.changes?.by_category?.app || 0;
+  const recentChange = state.overview?.last_24h?.by_category?.app || 0;
   const deltaWrap = $("#hero-delta");
   deltaWrap.hidden = recentChange <= 0;
   if (recentChange > 0) {
@@ -2100,7 +2097,6 @@ async function ensureStatsReady() {
     if (state.statsReady) return;
     state.statsReady = true;
     $("#stats").setAttribute("aria-busy", "false");
-    updateRecentChange();
     await renderStats();
   } catch (error) {
     $("#stats").setAttribute("aria-busy", "false");

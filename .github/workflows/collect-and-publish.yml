@@ -4,9 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # 03:17 in Israel during daylight-saving time; the exact minute is
-    # intentionally uncommon to avoid the busiest part of the hour.
-    - cron: "17 0 * * *"
+    # Every two hours; the exact minute is intentionally uncommon to avoid
+    # the busiest part of the hour.
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -39,7 +39,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Collect a daily snapshot
+      - name: Collect a snapshot
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -57,7 +57,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else
-            git commit -m "data: collect daily download snapshot"
+            git commit -m "data: collect download snapshot"
             git push
           fi
 

@@ -15,6 +15,7 @@ let dateFormat;
 let dateTimeFormat;
 let snapshotDateFormat;
 let dayFormat;
+let weekdayFormat;
 let relativeTimeFormat;
 let percentFormat;
 
@@ -27,7 +28,8 @@ function buildFormatters() {
   snapshotDateFormat = new Intl.DateTimeFormat(dateLocale, {
     day: "numeric", month: "short", year: "numeric", timeZone: "UTC",
   });
-  dayFormat = new Intl.DateTimeFormat(dateLocale, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
+  dayFormat = new Intl.DateTimeFormat(dateLocale, { day: "numeric", month: "long", timeZone: "UTC" });
+  weekdayFormat = new Intl.DateTimeFormat(dateLocale, { weekday: "long", timeZone: "UTC" });
   dateTimeFormat = new Intl.DateTimeFormat(dateLocale, {
     day: "numeric",
     month: "short",
@@ -41,6 +43,7 @@ function buildFormatters() {
 
 buildFormatters();
 
+const LIVE_RELEASES_URL = "https://api.github.com/repos/Otzaria/otzaria/releases?per_page=100";
 const themeStorageKey = "otzaria-download-tracker-theme";
 const themeMedia = window.matchMedia("(prefers-color-scheme: dark)");
 const themeColorByMode = { light: "#f3e6da", dark: "#000000" };
@@ -66,6 +69,7 @@ const channelLabel = (key) => t(`channel.${key}`);
 
 const state = {
   overview: null,
+  liveGain: null,
   latest: null,
   timeseries: null,
   chart: null,
@@ -372,11 +376,32 @@ function bindScrollSpy() {
   sections.forEach((section) => observer.observe(section));
 }
 
+/** Add what GitHub counted since the last collection. One request covers the
+ * newest releases, where nearly all new downloads land. Any failure (rate limit,
+ * blocked network) simply leaves the collected number on screen. */
+async function refreshLiveTotal() {
+  const base = state.overview?.live_base;
+  if (!base) return;
+  try {
+    const releases = await fetchJson(LIVE_RELEASES_URL, { cache: "default" });
+    state.liveGain = releases
+      .filter((release) => !release.draft)
+      .reduce((total, release) => {
+        const downloads = release.assets
+          .filter((asset) => asset.name.toLowerCase() !== "otzaria-android.json")
+          .reduce((sum, asset) => sum + asset.download_count, 0);
+        return total + Math.max(0, downloads - (base[release.id] ?? 0));
+      }, 0);
+    renderMetrics();
+  } catch { /* Keep the collected number. */ }
+}
+
 function renderMetrics() {
   const summary = state.overview.summary;
+  const live = state.liveGain ?? 0;
   // The headline is the software family only (summary.by_category.app), which is
   // what people mean by "how many downloads does Otzaria have".
-  $("#hero-total").textContent = formatNumber(summary.by_category.app);
+  $("#hero-total").textContent = formatNumber(summary.by_category.app + live);
   $("#hero-total").classList.remove("loading-value");
   $("#hero-library").textContent = formatNumber(summary.by_category.library);
   $("#hero-delta-total").textContent = formatNumber(summary.by_category.delta);
@@ -389,9 +414,9 @@ function renderMetrics() {
   updatedElement.title = dateTimeFormat.format(updatedDate);
   updatedElement.textContent = relativeTime(updatedDate);
 
-  $("#metric-app").textContent = formatCompact(summary.by_category.app);
+  $("#metric-app").textContent = formatCompact(summary.by_category.app + live);
   $("#metric-sivan22").textContent = formatCompact(summary.by_source.sivan22);
-  $("#metric-otzaria").textContent = formatCompact(summary.by_source.otzaria);
+  $("#metric-otzaria").textContent = formatCompact(summary.by_source.otzaria + live);
   $("#metric-library").textContent = formatCompact(summary.by_category.library);
   $("#metric-delta").textContent = formatCompact(summary.by_category.delta);
   $("#metric-releases").textContent = formatNumber(summary.release_count);
@@ -2091,7 +2116,10 @@ function updateRecentChange() {
     tile.hidden = count === undefined;
     if (tile.hidden) return;
     $(".hero-recent-value bdi", tile).textContent = `+${formatNumber(count)}`;
-    if (gains.date) $(".hero-recent-note", tile).textContent = dayFormat.format(Date.parse(gains.date));
+    if (!gains.date) return;
+    const date = Date.parse(gains.date);
+    $(".hero-recent-title", tile).textContent = t("hero.lastDay", { day: weekdayFormat.format(date) });
+    $(".hero-recent-note", tile).textContent = dayFormat.format(date);
   });
   $("#hero-recent").hidden = tiles.every(([selector]) => $(selector).hidden);
 }
@@ -2188,6 +2216,7 @@ async function init() {
     renderMetrics();
     renderDownloadGrid();
     initLazyContent();
+    refreshLiveTotal();
   } catch (error) {
     const message = document.createElement("div");
     message.className = "error-state";

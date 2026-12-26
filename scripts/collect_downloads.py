@@ -265,6 +265,15 @@ def build_overview(latest: dict[str, Any]) -> dict[str, Any]:
         "sources": latest.get("sources", []),
         "summary": latest["summary"],
         "featured_release": featured_release,
+        # Per-release app counters, so the page can add what GitHub reports on
+        # top of this snapshot and show an up-to-the-minute headline.
+        "live_base": {
+            str(release["id"]): sum(
+                asset["downloads"] for asset in release["assets"] if asset["category"] == "app"
+            )
+            for release in latest.get("releases", [])
+            if release.get("source") == "otzaria"
+        },
     }
 
 

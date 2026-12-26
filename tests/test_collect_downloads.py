@@ -354,5 +354,19 @@ class Last24HoursTests(unittest.TestCase):
             self.assertEqual((result["date"], result["by_category"]["app"]), ("2026-01-01", 100))
 
 
+class LiveBaseTests(unittest.TestCase):
+    def test_holds_app_counters_of_the_current_repository_only(self):
+        def release(identifier, source):
+            assets = [{"category": "app", "downloads": 5}, {"category": "auxiliary", "downloads": 7}]
+            return {"id": identifier, "source": source, "assets": assets}
+
+        latest = {
+            "collected_at": "2026-01-01T00:00:00Z",
+            "summary": {},
+            "releases": [release(1, "otzaria"), release(2, "sivan22")],
+        }
+        self.assertEqual(build_overview(latest)["live_base"], {"1": 5})
+
+
 if __name__ == "__main__":
     unittest.main()

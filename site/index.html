@@ -11,7 +11,7 @@
     <meta property="og:image" content="og.png">
     <meta data-i18n-content="meta.ogLocale" property="og:locale" content="he_IL">
     <meta name="twitter:card" content="summary_large_image">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://otzaria.org; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://otzaria.org; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none'">
     <title data-i18n="meta.title">לוח ההורדות של אוצריא</title>
     <link rel="alternate" hreflang="he" href="?lang=he">
     <link rel="alternate" hreflang="en" href="?lang=en">
@@ -90,7 +90,7 @@
                 <dd class="hero-recent-note" data-i18n="hero.last24hNote"></dd>
               </div>
               <div class="hero-recent-item" id="hero-last-day" hidden>
-                <dt><span class="material-symbols" aria-hidden="true">today</span> <span data-i18n="hero.lastDay">יממה מלאה</span></dt>
+                <dt><span class="material-symbols" aria-hidden="true">today</span> <span class="hero-recent-title"></span></dt>
                 <dd class="hero-recent-value"><bdi dir="ltr"></bdi></dd>
                 <dd class="hero-recent-note"></dd>
               </div>

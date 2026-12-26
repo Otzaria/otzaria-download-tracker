@@ -65,7 +65,7 @@
       "hero.updatedLoading": "טוען נתונים…",
       "hero.last24h": "24 השעות האחרונות",
       "hero.last24hNote": "מתעדכן כל שעתיים",
-      "hero.lastDay": "יממה מלאה",
+      "hero.lastDay": "ב{day}",
 
       /* ---------- Key metrics ---------- */
       "metrics.aria": "מדדים מרכזיים",
@@ -370,7 +370,7 @@
       "hero.updatedLoading": "Loading data…",
       "hero.last24h": "Last 24 hours",
       "hero.last24hNote": "Updated every two hours",
-      "hero.lastDay": "Full day",
+      "hero.lastDay": "On {day}",
 
       /* ---------- Key metrics ---------- */
       "metrics.aria": "Key metrics",

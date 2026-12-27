@@ -4821,31 +4821,31 @@
     },
     {
       "date": "2026-12-27",
-      "collected_at": "2026-12-27T06:26:53Z",
+      "collected_at": "2026-12-27T08:22:08Z",
       "totals": {
-        "tracked_downloads": 278355,
+        "tracked_downloads": 278442,
         "by_source": {
-          "sivan22": 50330,
-          "otzaria": 151909,
-          "seforim": 76116
+          "sivan22": 50331,
+          "otzaria": 151967,
+          "seforim": 76144
         },
         "by_category": {
-          "app": 202239,
-          "library": 15692,
-          "delta": 60424
+          "app": 202298,
+          "library": 15695,
+          "delta": 60449
         }
       },
       "changes": {
-        "tracked_downloads": 344,
+        "tracked_downloads": 431,
         "by_source": {
-          "sivan22": 0,
-          "otzaria": 222,
-          "seforim": 122
+          "sivan22": 1,
+          "otzaria": 280,
+          "seforim": 150
         },
         "by_category": {
-          "app": 222,
-          "library": 30,
-          "delta": 92
+          "app": 281,
+          "library": 33,
+          "delta": 117
         }
       }
     }

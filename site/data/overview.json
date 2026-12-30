@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-30T20:23:42Z",
+  "collected_at": "2026-12-30T22:21:37Z",
   "notice_he": "Y-PLONI/otzaria הועבר אל Otzaria/otzaria ואינו נספר כמקור נפרד.",
   "sources": [
     {
@@ -26,16 +26,16 @@
     }
   ],
   "summary": {
-    "tracked_downloads": 283300,
+    "tracked_downloads": 283595,
     "by_source": {
       "sivan22": 50350,
-      "otzaria": 155080,
-      "seforim": 77870
+      "otzaria": 155239,
+      "seforim": 78006
     },
     "by_category": {
-      "app": 205430,
-      "library": 15729,
-      "delta": 62141
+      "app": 205589,
+      "library": 15730,
+      "delta": 62276
     },
     "release_count": 610,
     "asset_count": 3045
@@ -53,7 +53,7 @@
         "id": 703113233,
         "name": "Otzaria-Download-Assistant-windows.exe",
         "category": "app",
-        "downloads": 10276,
+        "downloads": 10314,
         "size": 8560877,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/Otzaria-Download-Assistant-windows.exe"
@@ -62,7 +62,7 @@
         "id": 703201758,
         "name": "otzaria-release-manifest.json",
         "category": "app",
-        "downloads": 9496,
+        "downloads": 9533,
         "size": 22007,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-release-manifest.json"
@@ -71,7 +71,7 @@
         "id": 703146103,
         "name": "otzaria-0.9.98-windows.exe",
         "category": "app",
-        "downloads": 7025,
+        "downloads": 7047,
         "size": 62453618,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows.exe"
@@ -80,7 +80,7 @@
         "id": 703113727,
         "name": "otzaria-0.9.98-windows-full.exe.part-000",
         "category": "app",
-        "downloads": 5427,
+        "downloads": 5450,
         "size": 1992294400,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-000"
@@ -89,7 +89,7 @@
         "id": 703116164,
         "name": "otzaria-0.9.98-windows-full.exe.part-001",
         "category": "app",
-        "downloads": 3248,
+        "downloads": 3260,
         "size": 670348444,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-001"
@@ -98,7 +98,7 @@
         "id": 703146512,
         "name": "otzaria-0.9.98-windows_arm64.exe",
         "category": "app",
-        "downloads": 1830,
+        "downloads": 1841,
         "size": 60757259,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows_arm64.exe"
@@ -107,7 +107,7 @@
         "id": 703098241,
         "name": "app-release.apk",
         "category": "app",
-        "downloads": 1037,
+        "downloads": 1038,
         "size": 108738427,
         "content_type": "application/vnd.android.package-archive",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/app-release.apk"
@@ -116,7 +116,7 @@
         "id": 703147685,
         "name": "otzaria-update-windows-x64-0.9.98_801-to-0.9.98.3_809.zip",
         "category": "app",
-        "downloads": 1032,
+        "downloads": 1034,
         "size": 25819745,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-windows-x64-0.9.98_801-to-0.9.98.3_809.zip"
@@ -161,7 +161,7 @@
         "id": 703132489,
         "name": "otzaria-0.9.98-library.tar.zst.part-000",
         "category": "app",
-        "downloads": 431,
+        "downloads": 433,
         "size": 1992294400,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.part-000"
@@ -188,7 +188,7 @@
         "id": 703129753,
         "name": "Otzaria-Download-Assistant-macos.zip",
         "category": "app",
-        "downloads": 303,
+        "downloads": 305,
         "size": 7549862,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/Otzaria-Download-Assistant-macos.zip"
@@ -224,7 +224,7 @@
         "id": 703117422,
         "name": "otzaria-windows.zip",
         "category": "app",
-        "downloads": 202,
+        "downloads": 203,
         "size": 64680514,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-windows.zip"
@@ -332,7 +332,7 @@
         "id": 703142652,
         "name": "otzaria-android-full-part1.zip",
         "category": "app",
-        "downloads": 119,
+        "downloads": 120,
         "size": 622692953,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-android-full-part1.zip"
@@ -374,6 +374,15 @@
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-windows-x64-0.9.98_801-to-0.9.98.3_809-files.zip"
       },
       {
+        "id": 703132364,
+        "name": "otzaria-0.9.98-library.tar.zst.manifest.json",
+        "category": "app",
+        "downloads": 53,
+        "size": 613,
+        "content_type": "application/octet-stream",
+        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.manifest.json"
+      },
+      {
         "id": 703117464,
         "name": "otzaria-0.9.98-windows_arm64-full.exe.manifest.json",
         "category": "app",
@@ -381,15 +390,6 @@
         "size": 654,
         "content_type": "application/octet-stream",
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows_arm64-full.exe.manifest.json"
-      },
-      {
-        "id": 703132364,
-        "name": "otzaria-0.9.98-library.tar.zst.manifest.json",
-        "category": "app",
-        "downloads": 50,
-        "size": 613,
-        "content_type": "application/octet-stream",
-        "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.manifest.json"
       },
       {
         "id": 703125063,
@@ -662,15 +662,15 @@
         "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-macos-universal-0.9.98.2_807-to-0.9.98.3_809-files.zip"
       }
     ],
-    "downloads": 47237
+    "downloads": 47392
   },
   "live_base": {
-    "431929287": 47237,
+    "431929287": 47392,
     "424666509": 6411,
     "403616426": 15997,
-    "388050642": 5961,
-    "383628186": 2710,
-    "361336910": 10270,
+    "388050642": 5962,
+    "383628186": 2712,
+    "361336910": 10271,
     "347669447": 7387,
     "338618095": 5475,
     "338398877": 1425,
@@ -1067,30 +1067,30 @@
     "229104428": 9
   },
   "last_24h": {
-    "tracked_downloads": 1451,
+    "tracked_downloads": 1515,
     "by_source": {
       "sivan22": 5,
-      "otzaria": 887,
-      "seforim": 559
+      "otzaria": 904,
+      "seforim": 606
     },
     "by_category": {
-      "app": 892,
-      "library": 8,
-      "delta": 551
+      "app": 909,
+      "library": 9,
+      "delta": 597
     }
   },
   "last_day": {
-    "date": "2026-12-29",
-    "tracked_downloads": 1198,
+    "date": "2026-12-30",
+    "tracked_downloads": 1503,
     "by_source": {
-      "sivan22": 2,
-      "otzaria": 779,
-      "seforim": 417
+      "sivan22": 5,
+      "otzaria": 900,
+      "seforim": 597
     },
     "by_category": {
-      "app": 781,
-      "library": 19,
-      "delta": 398
+      "app": 905,
+      "library": 9,
+      "delta": 589
     }
   }
 }

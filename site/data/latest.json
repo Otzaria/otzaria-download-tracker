@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-31T10:21:20Z",
+  "collected_at": "2026-12-31T12:25:00Z",
   "notice_he": "Y-PLONI/otzaria הועבר אל Otzaria/otzaria ואינו נספר כמקור נפרד.",
   "sources": [
     {
@@ -26,16 +26,16 @@
     }
   ],
   "summary": {
-    "tracked_downloads": 284027,
+    "tracked_downloads": 284172,
     "by_source": {
-      "sivan22": 50351,
-      "otzaria": 155552,
-      "seforim": 78124
+      "sivan22": 50352,
+      "otzaria": 155654,
+      "seforim": 78166
     },
     "by_category": {
-      "app": 205903,
-      "library": 15732,
-      "delta": 62392
+      "app": 206006,
+      "library": 15734,
+      "delta": 62432
     },
     "release_count": 610,
     "asset_count": 3045
@@ -84,7 +84,7 @@
           "id": 966574038,
           "name": "seforim-schema8.db.zst.part-000",
           "category": "auxiliary",
-          "downloads": 31,
+          "downloads": 33,
           "size": 1992294400,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/seforim-schema8.db.zst.part-000"
@@ -93,7 +93,7 @@
           "id": 966653346,
           "name": "seforim-schema8.db.zst.part-001",
           "category": "auxiliary",
-          "downloads": 24,
+          "downloads": 25,
           "size": 232658415,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/seforim-schema8.db.zst.part-001"
@@ -102,7 +102,7 @@
           "id": 966573866,
           "name": "seforim-schema8.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 23,
+          "downloads": 24,
           "size": 589,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/seforim-schema8.db.zst.manifest.json"
@@ -111,7 +111,7 @@
           "id": 966573546,
           "name": "patch-v44-v45.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 19,
+          "downloads": 21,
           "size": 8922,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/patch-v44-v45.db.zst.manifest.json"
@@ -120,7 +120,7 @@
           "id": 966664729,
           "name": "patch-v29-v45.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 16,
+          "downloads": 17,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/patch-v29-v45.db.zst.manifest.json"
@@ -129,7 +129,7 @@
           "id": 966688835,
           "name": "patch-v43-v45.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 16,
+          "downloads": 17,
           "size": 8923,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/patch-v43-v45.db.zst.manifest.json"
@@ -138,7 +138,7 @@
           "id": 966677292,
           "name": "patch-v37-v45.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 15,
+          "downloads": 16,
           "size": 8923,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/patch-v37-v45.db.zst.manifest.json"
@@ -156,7 +156,7 @@
           "id": 966689776,
           "name": "build_provenance.json",
           "category": "auxiliary",
-          "downloads": 11,
+          "downloads": 13,
           "size": 7728,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/build_provenance.json"
@@ -174,7 +174,7 @@
           "id": 966689953,
           "name": "library_stats.json",
           "category": "auxiliary",
-          "downloads": 7,
+          "downloads": 8,
           "size": 82,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v45-20261229144852/library_stats.json"
@@ -348,7 +348,7 @@
           "id": 931569337,
           "name": "otzaria-vectors-bda2b58a-v44-base.manifest.json",
           "category": "auxiliary",
-          "downloads": 380,
+          "downloads": 383,
           "size": 3500,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-daas-p256-keyed-v44-20261218123905/otzaria-vectors-bda2b58a-v44-base.manifest.json"
@@ -600,7 +600,7 @@
           "id": 907049118,
           "name": "otzaria-vectors-a31f7627-v43-v44.manifest.json",
           "category": "auxiliary",
-          "downloads": 882,
+          "downloads": 886,
           "size": 2923,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-delta-v44-20261218123905/otzaria-vectors-a31f7627-v43-v44.manifest.json"
@@ -609,7 +609,7 @@
           "id": 907046526,
           "name": "otzaria-vectors-a31f7627-v43-v44.oxv.zst",
           "category": "auxiliary",
-          "downloads": 847,
+          "downloads": 851,
           "size": 27971222,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-delta-v44-20261218123905/otzaria-vectors-a31f7627-v43-v44.oxv.zst"
@@ -840,7 +840,7 @@
           "id": 907017303,
           "name": "otzaria-vectors-a31f7627-v44-base.manifest.json",
           "category": "auxiliary",
-          "downloads": 2725,
+          "downloads": 2744,
           "size": 3061,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-v44-20261218123905/otzaria-vectors-a31f7627-v44-base.manifest.json"
@@ -849,7 +849,7 @@
           "id": 906956661,
           "name": "otzaria-vectors-a31f7627-v44-base.oxv.zst",
           "category": "auxiliary",
-          "downloads": 1177,
+          "downloads": 1180,
           "size": 1902380206,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-v44-20261218123905/otzaria-vectors-a31f7627-v44-base.oxv.zst"
@@ -888,7 +888,7 @@
           "id": 906853439,
           "name": "otzaria-vectors-0e87cbd9-v44-base.manifest.json",
           "category": "auxiliary",
-          "downloads": 1745,
+          "downloads": 1755,
           "size": 3011,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-v44-20261218123905/otzaria-vectors-0e87cbd9-v44-base.manifest.json"
@@ -966,7 +966,7 @@
           "id": 901838994,
           "name": "seforim-schema7.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 17768,
+          "downloads": 17878,
           "size": 589,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/seforim-schema7.db.zst.manifest.json"
@@ -975,7 +975,7 @@
           "id": 901989122,
           "name": "patch-v28-v44.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 16146,
+          "downloads": 16270,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v28-v44.db.zst.manifest.json"
@@ -984,7 +984,7 @@
           "id": 901988024,
           "name": "patch-v40-v44.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 16065,
+          "downloads": 16187,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v40-v44.db.zst.manifest.json"
@@ -993,7 +993,7 @@
           "id": 901965404,
           "name": "patch-v42-v44.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 16039,
+          "downloads": 16160,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v42-v44.db.zst.manifest.json"
@@ -1002,7 +1002,7 @@
           "id": 901967111,
           "name": "patch-v43-v44.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 16025,
+          "downloads": 16146,
           "size": 8541,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v43-v44.db.zst.manifest.json"
@@ -1011,7 +1011,7 @@
           "id": 902007039,
           "name": "patch-v36-v44.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 15778,
+          "downloads": 15896,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v36-v44.db.zst.manifest.json"
@@ -1020,7 +1020,7 @@
           "id": 901839358,
           "name": "seforim-schema7.db.zst.part-000",
           "category": "auxiliary",
-          "downloads": 4766,
+          "downloads": 4787,
           "size": 1992294400,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/seforim-schema7.db.zst.part-000"
@@ -1029,7 +1029,7 @@
           "id": 901952827,
           "name": "seforim-schema7.db.zst.part-001",
           "category": "auxiliary",
-          "downloads": 3557,
+          "downloads": 3574,
           "size": 176363353,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/seforim-schema7.db.zst.part-001"
@@ -1038,7 +1038,7 @@
           "id": 902049967,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 3198,
+          "downloads": 3215,
           "size": 61994,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/library-changes.md"
@@ -1047,7 +1047,7 @@
           "id": 902008755,
           "name": "build_provenance.json",
           "category": "auxiliary",
-          "downloads": 2794,
+          "downloads": 2801,
           "size": 7304,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/build_provenance.json"
@@ -1056,7 +1056,7 @@
           "id": 901965752,
           "name": "patch-v43-v44.db.zst",
           "category": "delta",
-          "downloads": 2653,
+          "downloads": 2663,
           "size": 29342058,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v43-v44.db.zst"
@@ -1065,7 +1065,7 @@
           "id": 902008936,
           "name": "library_stats.json",
           "category": "auxiliary",
-          "downloads": 1827,
+          "downloads": 1828,
           "size": 82,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/library_stats.json"
@@ -1074,7 +1074,7 @@
           "id": 901736036,
           "name": "seforim.db.buildstate.zst",
           "category": "auxiliary",
-          "downloads": 1318,
+          "downloads": 1321,
           "size": 762158017,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/seforim.db.buildstate.zst"
@@ -1083,7 +1083,7 @@
           "id": 901962893,
           "name": "patch-v42-v44.db.zst",
           "category": "delta",
-          "downloads": 957,
+          "downloads": 964,
           "size": 64025746,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v42-v44.db.zst"
@@ -1092,7 +1092,7 @@
           "id": 901992304,
           "name": "patch-v36-v44.db.zst",
           "category": "delta",
-          "downloads": 951,
+          "downloads": 956,
           "size": 291984458,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v36-v44.db.zst"
@@ -1101,7 +1101,7 @@
           "id": 901984283,
           "name": "patch-v40-v44.db.zst",
           "category": "delta",
-          "downloads": 843,
+          "downloads": 849,
           "size": 102932176,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/patch-v40-v44.db.zst"
@@ -1110,7 +1110,7 @@
           "id": 902094289,
           "name": "otzaria-library-index.provenance.json",
           "category": "auxiliary",
-          "downloads": 800,
+          "downloads": 804,
           "size": 3683,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/otzaria-library-index.provenance.json"
@@ -1170,7 +1170,7 @@
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v44-20261218123905/linker-corrections-report.json"
         }
       ],
-      "downloads": 5420
+      "downloads": 5448
     },
     {
       "id": 486796419,
@@ -1263,7 +1263,7 @@
           "id": 872425412,
           "name": "otzaria-vectors-a31f7627-v42-v43.manifest.json",
           "category": "auxiliary",
-          "downloads": 818,
+          "downloads": 819,
           "size": 2922,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-delta-v43-20261212161059/otzaria-vectors-a31f7627-v42-v43.manifest.json"
@@ -1272,7 +1272,7 @@
           "id": 872422092,
           "name": "otzaria-vectors-a31f7627-v42-v43.oxv.zst",
           "category": "auxiliary",
-          "downloads": 780,
+          "downloads": 781,
           "size": 21447679,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-delta-v43-20261212161059/otzaria-vectors-a31f7627-v42-v43.oxv.zst"
@@ -1629,7 +1629,7 @@
           "id": 871001322,
           "name": "patch-v27-v43.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 25654,
+          "downloads": 25773,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/patch-v27-v43.db.zst.manifest.json"
@@ -1638,7 +1638,7 @@
           "id": 871023133,
           "name": "patch-v41-v43.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 25454,
+          "downloads": 25573,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/patch-v41-v43.db.zst.manifest.json"
@@ -1647,7 +1647,7 @@
           "id": 871020337,
           "name": "patch-v39-v43.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 25216,
+          "downloads": 25331,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/patch-v39-v43.db.zst.manifest.json"
@@ -1656,7 +1656,7 @@
           "id": 871025236,
           "name": "patch-v42-v43.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 25113,
+          "downloads": 25228,
           "size": 8541,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/patch-v42-v43.db.zst.manifest.json"
@@ -1665,7 +1665,7 @@
           "id": 871015664,
           "name": "patch-v35-v43.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 25107,
+          "downloads": 25222,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/patch-v35-v43.db.zst.manifest.json"
@@ -1674,7 +1674,7 @@
           "id": 870901395,
           "name": "seforim-schema7.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 11058,
+          "downloads": 11065,
           "size": 589,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/seforim-schema7.db.zst.manifest.json"
@@ -1683,7 +1683,7 @@
           "id": 871056703,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 2991,
+          "downloads": 2995,
           "size": 40327,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/library-changes.md"
@@ -1710,7 +1710,7 @@
           "id": 871020531,
           "name": "patch-v41-v43.db.zst",
           "category": "delta",
-          "downloads": 1932,
+          "downloads": 1937,
           "size": 61708558,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/patch-v41-v43.db.zst"
@@ -1833,7 +1833,7 @@
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v43-20261212161059/linker-corrections-report.json"
         }
       ],
-      "downloads": 4800
+      "downloads": 4805
     },
     {
       "id": 477674332,
@@ -1869,7 +1869,7 @@
           "id": 847791906,
           "name": "otzaria-vectors-a31f7627-v41-v42.manifest.json",
           "category": "auxiliary",
-          "downloads": 782,
+          "downloads": 783,
           "size": 3065,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-delta-v42-20261206004418/otzaria-vectors-a31f7627-v41-v42.manifest.json"
@@ -1878,7 +1878,7 @@
           "id": 847789407,
           "name": "otzaria-vectors-a31f7627-v41-v42.oxv.zst",
           "category": "auxiliary",
-          "downloads": 744,
+          "downloads": 745,
           "size": 29977911,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-delta-v42-20261206004418/otzaria-vectors-a31f7627-v41-v42.oxv.zst"
@@ -2235,7 +2235,7 @@
           "id": 839112185,
           "name": "patch-v26-v42.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 33482,
+          "downloads": 33599,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v42-20261206004418/patch-v26-v42.db.zst.manifest.json"
@@ -2244,7 +2244,7 @@
           "id": 839132080,
           "name": "patch-v38-v42.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 32761,
+          "downloads": 32873,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v42-20261206004418/patch-v38-v42.db.zst.manifest.json"
@@ -2253,7 +2253,7 @@
           "id": 839138087,
           "name": "patch-v40-v42.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 32714,
+          "downloads": 32826,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v42-20261206004418/patch-v40-v42.db.zst.manifest.json"
@@ -2262,7 +2262,7 @@
           "id": 839124568,
           "name": "patch-v34-v42.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 32661,
+          "downloads": 32774,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v42-20261206004418/patch-v34-v42.db.zst.manifest.json"
@@ -2271,7 +2271,7 @@
           "id": 839143907,
           "name": "patch-v41-v42.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 32653,
+          "downloads": 32765,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v42-20261206004418/patch-v41-v42.db.zst.manifest.json"
@@ -2280,7 +2280,7 @@
           "id": 839058507,
           "name": "seforim-schema7.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 10347,
+          "downloads": 10352,
           "size": 589,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v42-20261206004418/seforim-schema7.db.zst.manifest.json"
@@ -2289,7 +2289,7 @@
           "id": 839169969,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 2439,
+          "downloads": 2442,
           "size": 33072,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v42-20261206004418/library-changes.md"
@@ -2559,7 +2559,7 @@
           "id": 798561288,
           "name": "otzaria-vectors-a31f7627-v39-v41.manifest.json",
           "category": "auxiliary",
-          "downloads": 607,
+          "downloads": 608,
           "size": 2994,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-delta-v41-20261126162443/otzaria-vectors-a31f7627-v39-v41.manifest.json"
@@ -2568,7 +2568,7 @@
           "id": 798560660,
           "name": "otzaria-vectors-a31f7627-v39-v41.oxv.zst",
           "category": "auxiliary",
-          "downloads": 550,
+          "downloads": 551,
           "size": 8206328,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/vectors-qa491-windows-delta-v41-20261126162443/otzaria-vectors-a31f7627-v39-v41.oxv.zst"
@@ -2943,7 +2943,7 @@
           "id": 797405971,
           "name": "patch-v25-v41.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 42541,
+          "downloads": 42656,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v41-20261126162443/patch-v25-v41.db.zst.manifest.json"
@@ -2952,7 +2952,7 @@
           "id": 797418361,
           "name": "patch-v37-v41.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 42030,
+          "downloads": 42141,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v41-20261126162443/patch-v37-v41.db.zst.manifest.json"
@@ -2961,7 +2961,7 @@
           "id": 797419752,
           "name": "patch-v40-v41.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 42006,
+          "downloads": 42117,
           "size": 8541,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v41-20261126162443/patch-v40-v41.db.zst.manifest.json"
@@ -2970,7 +2970,7 @@
           "id": 797419158,
           "name": "patch-v39-v41.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 41822,
+          "downloads": 41933,
           "size": 8541,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v41-20261126162443/patch-v39-v41.db.zst.manifest.json"
@@ -2979,7 +2979,7 @@
           "id": 797414905,
           "name": "patch-v33-v41.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 41731,
+          "downloads": 41842,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v41-20261126162443/patch-v33-v41.db.zst.manifest.json"
@@ -2988,7 +2988,7 @@
           "id": 797419887,
           "name": "seforim-schema7.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 12584,
+          "downloads": 12589,
           "size": 589,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v41-20261126162443/seforim-schema7.db.zst.manifest.json"
@@ -2997,7 +2997,7 @@
           "id": 797502416,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 3058,
+          "downloads": 3061,
           "size": 22149,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v41-20261126162443/library-changes.md"
@@ -3426,7 +3426,7 @@
           "id": 782921174,
           "name": "patch-v24-v40.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 46670,
+          "downloads": 46785,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/patch-v24-v40.db.zst.manifest.json"
@@ -3435,7 +3435,7 @@
           "id": 782941902,
           "name": "patch-v39-v40.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 46318,
+          "downloads": 46433,
           "size": 8540,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/patch-v39-v40.db.zst.manifest.json"
@@ -3444,7 +3444,7 @@
           "id": 782941449,
           "name": "patch-v38-v40.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 46015,
+          "downloads": 46126,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/patch-v38-v40.db.zst.manifest.json"
@@ -3453,7 +3453,7 @@
           "id": 782939382,
           "name": "patch-v36-v40.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 45883,
+          "downloads": 45994,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/patch-v36-v40.db.zst.manifest.json"
@@ -3462,7 +3462,7 @@
           "id": 782933968,
           "name": "patch-v32-v40.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 45676,
+          "downloads": 45787,
           "size": 8010,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/patch-v32-v40.db.zst.manifest.json"
@@ -3471,7 +3471,7 @@
           "id": 782942035,
           "name": "seforim-schema7.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 8820,
+          "downloads": 8825,
           "size": 589,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/seforim-schema7.db.zst.manifest.json"
@@ -3480,7 +3480,7 @@
           "id": 783076907,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 2443,
+          "downloads": 2448,
           "size": 81208,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/library-changes.md"
@@ -3498,7 +3498,7 @@
           "id": 782941626,
           "name": "patch-v39-v40.db.zst",
           "category": "delta",
-          "downloads": 1814,
+          "downloads": 1818,
           "size": 5388543,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/patch-v39-v40.db.zst"
@@ -3612,7 +3612,7 @@
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v40-20261123094345/patch-v24-v40.db.zst"
         }
       ],
-      "downloads": 4103
+      "downloads": 4107
     },
     {
       "id": 455283196,
@@ -3909,7 +3909,7 @@
           "id": 769589239,
           "name": "patch-v23-v39.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 49565,
+          "downloads": 49680,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/patch-v23-v39.db.zst.manifest.json"
@@ -3918,7 +3918,7 @@
           "id": 769607002,
           "name": "patch-v38-v39.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 48900,
+          "downloads": 49010,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/patch-v38-v39.db.zst.manifest.json"
@@ -3927,7 +3927,7 @@
           "id": 769605837,
           "name": "patch-v37-v39.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 48733,
+          "downloads": 48843,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/patch-v37-v39.db.zst.manifest.json"
@@ -3936,7 +3936,7 @@
           "id": 769603855,
           "name": "patch-v35-v39.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 48609,
+          "downloads": 48720,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/patch-v35-v39.db.zst.manifest.json"
@@ -3945,7 +3945,7 @@
           "id": 769599745,
           "name": "patch-v31-v39.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 48512,
+          "downloads": 48623,
           "size": 8010,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/patch-v31-v39.db.zst.manifest.json"
@@ -3954,7 +3954,7 @@
           "id": 769607161,
           "name": "seforim-schema7.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 7371,
+          "downloads": 7376,
           "size": 589,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/seforim-schema7.db.zst.manifest.json"
@@ -3963,7 +3963,7 @@
           "id": 769671431,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 2244,
+          "downloads": 2248,
           "size": 26226,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/library-changes.md"
@@ -3999,7 +3999,7 @@
           "id": 769589138,
           "name": "patch-v23-v39.db.zst",
           "category": "delta",
-          "downloads": 531,
+          "downloads": 532,
           "size": 345,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/patch-v23-v39.db.zst"
@@ -4095,7 +4095,7 @@
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v39-20261119190809/otzaria-library-index.tar.zst.part-001"
         }
       ],
-      "downloads": 3796
+      "downloads": 3797
     },
     {
       "id": 451874448,
@@ -4515,7 +4515,7 @@
           "id": 741005260,
           "name": "patch-v22-v38.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 57190,
+          "downloads": 57304,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v38-20261112163847/patch-v22-v38.db.zst.manifest.json"
@@ -4524,7 +4524,7 @@
           "id": 741021417,
           "name": "patch-v36-v38.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 56085,
+          "downloads": 56195,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v38-20261112163847/patch-v36-v38.db.zst.manifest.json"
@@ -4533,7 +4533,7 @@
           "id": 741014501,
           "name": "patch-v34-v38.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 56045,
+          "downloads": 56155,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v38-20261112163847/patch-v34-v38.db.zst.manifest.json"
@@ -4542,7 +4542,7 @@
           "id": 741025986,
           "name": "patch-v37-v38.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 56034,
+          "downloads": 56143,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v38-20261112163847/patch-v37-v38.db.zst.manifest.json"
@@ -4551,7 +4551,7 @@
           "id": 741026094,
           "name": "seforim-schema7.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 12468,
+          "downloads": 12473,
           "size": 589,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v38-20261112163847/seforim-schema7.db.zst.manifest.json"
@@ -4560,7 +4560,7 @@
           "id": 741105603,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 2371,
+          "downloads": 2374,
           "size": 40321,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v38-20261112163847/library-changes.md"
@@ -4980,7 +4980,7 @@
           "id": 715217181,
           "name": "patch-v21-v37.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 63559,
+          "downloads": 63672,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v37-20261105163520/patch-v21-v37.db.zst.manifest.json"
@@ -4989,7 +4989,7 @@
           "id": 715217734,
           "name": "patch-v29-v37.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 63432,
+          "downloads": 63545,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v37-20261105163520/patch-v29-v37.db.zst.manifest.json"
@@ -4998,7 +4998,7 @@
           "id": 715226661,
           "name": "patch-v35-v37.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 62601,
+          "downloads": 62709,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v37-20261105163520/patch-v35-v37.db.zst.manifest.json"
@@ -5007,7 +5007,7 @@
           "id": 715229213,
           "name": "patch-v36-v37.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 62553,
+          "downloads": 62659,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v37-20261105163520/patch-v36-v37.db.zst.manifest.json"
@@ -5016,7 +5016,7 @@
           "id": 715223418,
           "name": "patch-v33-v37.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 62403,
+          "downloads": 62511,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v37-20261105163520/patch-v33-v37.db.zst.manifest.json"
@@ -5025,7 +5025,7 @@
           "id": 715298963,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 2813,
+          "downloads": 2816,
           "size": 70692,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v37-20261105163520/library-changes.md"
@@ -5166,7 +5166,7 @@
           "id": 703113233,
           "name": "Otzaria-Download-Assistant-windows.exe",
           "category": "app",
-          "downloads": 10365,
+          "downloads": 10391,
           "size": 8560877,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/Otzaria-Download-Assistant-windows.exe"
@@ -5175,7 +5175,7 @@
           "id": 703201758,
           "name": "otzaria-release-manifest.json",
           "category": "app",
-          "downloads": 9604,
+          "downloads": 9629,
           "size": 22007,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-release-manifest.json"
@@ -5184,7 +5184,7 @@
           "id": 703146103,
           "name": "otzaria-0.9.98-windows.exe",
           "category": "app",
-          "downloads": 7081,
+          "downloads": 7093,
           "size": 62453618,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows.exe"
@@ -5193,7 +5193,7 @@
           "id": 703113727,
           "name": "otzaria-0.9.98-windows-full.exe.part-000",
           "category": "app",
-          "downloads": 5484,
+          "downloads": 5497,
           "size": 1992294400,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-000"
@@ -5202,7 +5202,7 @@
           "id": 703116164,
           "name": "otzaria-0.9.98-windows-full.exe.part-001",
           "category": "app",
-          "downloads": 3287,
+          "downloads": 3295,
           "size": 670348444,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-001"
@@ -5211,7 +5211,7 @@
           "id": 703146512,
           "name": "otzaria-0.9.98-windows_arm64.exe",
           "category": "app",
-          "downloads": 1845,
+          "downloads": 1852,
           "size": 60757259,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows_arm64.exe"
@@ -5220,7 +5220,7 @@
           "id": 703098241,
           "name": "app-release.apk",
           "category": "app",
-          "downloads": 1049,
+          "downloads": 1052,
           "size": 108738427,
           "content_type": "application/vnd.android.package-archive",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/app-release.apk"
@@ -5274,7 +5274,7 @@
           "id": 703132489,
           "name": "otzaria-0.9.98-library.tar.zst.part-000",
           "category": "app",
-          "downloads": 434,
+          "downloads": 436,
           "size": 1992294400,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.part-000"
@@ -5319,7 +5319,7 @@
           "id": 703136384,
           "name": "otzaria-0.9.98-library.tar.zst.part-001",
           "category": "app",
-          "downloads": 254,
+          "downloads": 256,
           "size": 513950788,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.part-001"
@@ -5463,7 +5463,7 @@
           "id": 703122673,
           "name": "otzaria-linux-full-arm64.tar.zst.part-000",
           "category": "app",
-          "downloads": 86,
+          "downloads": 87,
           "size": 1992294400,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-linux-full-arm64.tar.zst.part-000"
@@ -5481,7 +5481,7 @@
           "id": 703132364,
           "name": "otzaria-0.9.98-library.tar.zst.manifest.json",
           "category": "app",
-          "downloads": 55,
+          "downloads": 56,
           "size": 613,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-library.tar.zst.manifest.json"
@@ -5775,7 +5775,7 @@
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-update-macos-universal-0.9.98.2_807-to-0.9.98.3_809-files.zip"
         }
       ],
-      "downloads": 47699
+      "downloads": 47799
     },
     {
       "id": 431588230,
@@ -6165,7 +6165,7 @@
           "id": 699503807,
           "name": "patch-v20-v36.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 67077,
+          "downloads": 67187,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v36-20261101064231/patch-v20-v36.db.zst.manifest.json"
@@ -6174,7 +6174,7 @@
           "id": 699503966,
           "name": "patch-v28-v36.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 67025,
+          "downloads": 67135,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v36-20261101064231/patch-v28-v36.db.zst.manifest.json"
@@ -6183,7 +6183,7 @@
           "id": 699513931,
           "name": "patch-v34-v36.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 66305,
+          "downloads": 66411,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v36-20261101064231/patch-v34-v36.db.zst.manifest.json"
@@ -6192,7 +6192,7 @@
           "id": 699514209,
           "name": "patch-v35-v36.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 66091,
+          "downloads": 66197,
           "size": 8540,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v36-20261101064231/patch-v35-v36.db.zst.manifest.json"
@@ -6201,7 +6201,7 @@
           "id": 699511424,
           "name": "patch-v32-v36.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 65739,
+          "downloads": 65845,
           "size": 8009,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v36-20261101064231/patch-v32-v36.db.zst.manifest.json"
@@ -6210,7 +6210,7 @@
           "id": 699582978,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 2053,
+          "downloads": 2056,
           "size": 8792,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v36-20261101064231/library-changes.md"
@@ -6669,7 +6669,7 @@
           "id": 691412907,
           "name": "patch-v19-v35.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 68340,
+          "downloads": 68450,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v35-20261030043240/patch-v19-v35.db.zst.manifest.json"
@@ -6678,7 +6678,7 @@
           "id": 691413286,
           "name": "patch-v27-v35.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 68224,
+          "downloads": 68334,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v35-20261030043240/patch-v27-v35.db.zst.manifest.json"
@@ -6687,7 +6687,7 @@
           "id": 691428004,
           "name": "patch-v34-v35.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 67335,
+          "downloads": 67441,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v35-20261030043240/patch-v34-v35.db.zst.manifest.json"
@@ -6696,7 +6696,7 @@
           "id": 691425989,
           "name": "patch-v33-v35.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 67300,
+          "downloads": 67406,
           "size": 8543,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v35-20261030043240/patch-v33-v35.db.zst.manifest.json"
@@ -6705,7 +6705,7 @@
           "id": 691422718,
           "name": "patch-v31-v35.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 66902,
+          "downloads": 67008,
           "size": 8009,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v35-20261030043240/patch-v31-v35.db.zst.manifest.json"
@@ -6714,7 +6714,7 @@
           "id": 691491549,
           "name": "library-changes.md",
           "category": "auxiliary",
-          "downloads": 1773,
+          "downloads": 1776,
           "size": 31517,
           "content_type": "text/markdown; charset=utf-8",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v35-20261030043240/library-changes.md"
@@ -7545,7 +7545,7 @@
           "id": 678099830,
           "name": "patch-v18-v34.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 70642,
+          "downloads": 70747,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v34-20261025231155/patch-v18-v34.db.zst.manifest.json"
@@ -7554,7 +7554,7 @@
           "id": 678099997,
           "name": "patch-v26-v34.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 70613,
+          "downloads": 70718,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v34-20261025231155/patch-v26-v34.db.zst.manifest.json"
@@ -7563,7 +7563,7 @@
           "id": 678100836,
           "name": "patch-v33-v34.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 69835,
+          "downloads": 69940,
           "size": 8542,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v34-20261025231155/patch-v33-v34.db.zst.manifest.json"
@@ -7572,7 +7572,7 @@
           "id": 679639247,
           "name": "patch-v32-v34.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 69012,
+          "downloads": 69117,
           "size": 8009,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v34-20261025231155/patch-v32-v34.db.zst.manifest.json"
@@ -7953,7 +7953,7 @@
           "id": 629046716,
           "name": "patch-v16-v32.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 82345,
+          "downloads": 82449,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v32-20261010190601/patch-v16-v32.db.zst.manifest.json"
@@ -7962,7 +7962,7 @@
           "id": 629046851,
           "name": "patch-v24-v32.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 82202,
+          "downloads": 82305,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v32-20261010190601/patch-v24-v32.db.zst.manifest.json"
@@ -7971,7 +7971,7 @@
           "id": 629046983,
           "name": "patch-v28-v32.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 82087,
+          "downloads": 82190,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v32-20261010190601/patch-v28-v32.db.zst.manifest.json"
@@ -7980,7 +7980,7 @@
           "id": 629048592,
           "name": "patch-v31-v32.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 81152,
+          "downloads": 81255,
           "size": 7475,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v32-20261010190601/patch-v31-v32.db.zst.manifest.json"
@@ -8616,7 +8616,7 @@
           "id": 610744676,
           "name": "patch-v15-v31.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 86901,
+          "downloads": 87003,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v31-20261004170255/patch-v15-v31.db.zst.manifest.json"
@@ -8625,7 +8625,7 @@
           "id": 610744852,
           "name": "patch-v23-v31.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 86730,
+          "downloads": 86832,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v31-20261004170255/patch-v23-v31.db.zst.manifest.json"
@@ -8634,7 +8634,7 @@
           "id": 610745181,
           "name": "patch-v27-v31.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 86675,
+          "downloads": 86776,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v31-20261004170255/patch-v27-v31.db.zst.manifest.json"
@@ -8643,7 +8643,7 @@
           "id": 610745421,
           "name": "patch-v29-v31.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 86552,
+          "downloads": 86653,
           "size": 547,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v31-20261004170255/patch-v29-v31.db.zst.manifest.json"
@@ -9510,7 +9510,7 @@
           "id": 556055177,
           "name": "patch-v27-v28.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 96190,
+          "downloads": 96291,
           "size": 7128,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v28-20260910220310/patch-v27-v28.db.zst.manifest.json"
@@ -9519,7 +9519,7 @@
           "id": 556055308,
           "name": "seforim.db.zst",
           "category": "library",
-          "downloads": 3932,
+          "downloads": 3933,
           "size": 1434427227,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v28-20260910220310/seforim.db.zst"
@@ -9597,7 +9597,7 @@
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v28-20260910220310/otzaria-library-index.tar.zst.part-001"
         }
       ],
-      "downloads": 4651
+      "downloads": 4652
     },
     {
       "id": 386669298,
@@ -9642,7 +9642,7 @@
           "id": 547337044,
           "name": "otzaria-0.9.97-windows.exe",
           "category": "app",
-          "downloads": 610,
+          "downloads": 611,
           "size": 38782876,
           "content_type": "application/x-msdos-program",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.97%2B769/otzaria-0.9.97-windows.exe"
@@ -9891,7 +9891,7 @@
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.97%2B769/otzaria-linux-full-arm64.tar.gz.part-000"
         }
       ],
-      "downloads": 2713
+      "downloads": 2714
     },
     {
       "id": 383561916,
@@ -9936,7 +9936,7 @@
           "id": 547097950,
           "name": "patch-v19-v27.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 99123,
+          "downloads": 99224,
           "size": 640,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v27-20260906092829/patch-v19-v27.db.zst.manifest.json"
@@ -9945,7 +9945,7 @@
           "id": 547101809,
           "name": "patch-v23-v27.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 98951,
+          "downloads": 99052,
           "size": 640,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v27-20260906092829/patch-v23-v27.db.zst.manifest.json"
@@ -9954,7 +9954,7 @@
           "id": 547105202,
           "name": "patch-v25-v27.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 98892,
+          "downloads": 98993,
           "size": 640,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v27-20260906092829/patch-v25-v27.db.zst.manifest.json"
@@ -9963,7 +9963,7 @@
           "id": 547108270,
           "name": "patch-v26-v27.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 98780,
+          "downloads": 98881,
           "size": 640,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v27-20260906092829/patch-v26-v27.db.zst.manifest.json"
@@ -10674,7 +10674,7 @@
           "id": 534796963,
           "name": "patch-v15-v23.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 102451,
+          "downloads": 102552,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v23-20260829032606/patch-v15-v23.db.zst.manifest.json"
@@ -10683,7 +10683,7 @@
           "id": 534797356,
           "name": "patch-v19-v23.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 102262,
+          "downloads": 102363,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v23-20260829032606/patch-v19-v23.db.zst.manifest.json"
@@ -10692,7 +10692,7 @@
           "id": 534797747,
           "name": "patch-v21-v23.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 102175,
+          "downloads": 102276,
           "size": 610,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v23-20260829032606/patch-v21-v23.db.zst.manifest.json"
@@ -10701,7 +10701,7 @@
           "id": 534798039,
           "name": "patch-v22-v23.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 101925,
+          "downloads": 102026,
           "size": 609,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v23-20260829032606/patch-v22-v23.db.zst.manifest.json"
@@ -10866,7 +10866,7 @@
           "id": 524078245,
           "name": "patch-v14-v22.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 104742,
+          "downloads": 104843,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v22-20260821152805/patch-v14-v22.db.zst.manifest.json"
@@ -10875,7 +10875,7 @@
           "id": 524078341,
           "name": "patch-v18-v22.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 104562,
+          "downloads": 104662,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v22-20260821152805/patch-v18-v22.db.zst.manifest.json"
@@ -10884,7 +10884,7 @@
           "id": 524078408,
           "name": "patch-v20-v22.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 104400,
+          "downloads": 104500,
           "size": 610,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v22-20260821152805/patch-v20-v22.db.zst.manifest.json"
@@ -10893,7 +10893,7 @@
           "id": 524078458,
           "name": "patch-v21-v22.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 104223,
+          "downloads": 104323,
           "size": 609,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v22-20260821152805/patch-v21-v22.db.zst.manifest.json"
@@ -11037,7 +11037,7 @@
           "id": 514181849,
           "name": "patch-v17-v21.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 107076,
+          "downloads": 107176,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v21-20260814060554/patch-v17-v21.db.zst.manifest.json"
@@ -11046,7 +11046,7 @@
           "id": 514181914,
           "name": "patch-v19-v21.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 106957,
+          "downloads": 107057,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v21-20260814060554/patch-v19-v21.db.zst.manifest.json"
@@ -11055,7 +11055,7 @@
           "id": 514181984,
           "name": "patch-v20-v21.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 106849,
+          "downloads": 106949,
           "size": 609,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v21-20260814060554/patch-v20-v21.db.zst.manifest.json"
@@ -11160,7 +11160,7 @@
           "id": 505305688,
           "name": "patch-v16-v20.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 109702,
+          "downloads": 109802,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v20-20260807110905/patch-v16-v20.db.zst.manifest.json"
@@ -11169,7 +11169,7 @@
           "id": 505305773,
           "name": "patch-v18-v20.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 109562,
+          "downloads": 109662,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v20-20260807110905/patch-v18-v20.db.zst.manifest.json"
@@ -11178,7 +11178,7 @@
           "id": 505305878,
           "name": "patch-v19-v20.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 109341,
+          "downloads": 109441,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v20-20260807110905/patch-v19-v20.db.zst.manifest.json"
@@ -11187,7 +11187,7 @@
           "id": 505306824,
           "name": "seforim.db.zst",
           "category": "library",
-          "downloads": 902,
+          "downloads": 903,
           "size": 1547243670,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v20-20260807110905/seforim.db.zst"
@@ -11205,7 +11205,7 @@
           "id": 505305721,
           "name": "patch-v18-v20.db.zst",
           "category": "delta",
-          "downloads": 535,
+          "downloads": 537,
           "size": 19370803,
           "content_type": "application/zstd",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v20-20260807110905/patch-v18-v20.db.zst"
@@ -11247,7 +11247,7 @@
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v20-20260807110905/lines_snapshot.db.zst"
         }
       ],
-      "downloads": 2384
+      "downloads": 2387
     },
     {
       "id": 363100591,
@@ -11262,7 +11262,7 @@
           "id": 496744157,
           "name": "patch-v15-v19.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 112672,
+          "downloads": 112771,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v19-20260731105446/patch-v15-v19.db.zst.manifest.json"
@@ -11271,7 +11271,7 @@
           "id": 496744246,
           "name": "patch-v17-v19.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 112515,
+          "downloads": 112613,
           "size": 610,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v19-20260731105446/patch-v17-v19.db.zst.manifest.json"
@@ -11280,7 +11280,7 @@
           "id": 496744346,
           "name": "patch-v18-v19.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 112370,
+          "downloads": 112468,
           "size": 606,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v19-20260731105446/patch-v18-v19.db.zst.manifest.json"
@@ -11457,7 +11457,7 @@
           "id": 492992310,
           "name": "patch-v14-v18.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 113501,
+          "downloads": 113599,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v18-20260728123527/patch-v14-v18.db.zst.manifest.json"
@@ -11466,7 +11466,7 @@
           "id": 492992396,
           "name": "patch-v16-v18.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 113418,
+          "downloads": 113516,
           "size": 610,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v18-20260728123527/patch-v16-v18.db.zst.manifest.json"
@@ -11475,7 +11475,7 @@
           "id": 492992489,
           "name": "patch-v17-v18.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 113206,
+          "downloads": 113304,
           "size": 609,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v18-20260728123527/patch-v17-v18.db.zst.manifest.json"
@@ -11559,7 +11559,7 @@
           "id": 489878797,
           "name": "patch-v15-v17.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 113531,
+          "downloads": 113629,
           "size": 611,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v17-20260725215227/patch-v15-v17.db.zst.manifest.json"
@@ -11568,7 +11568,7 @@
           "id": 489878836,
           "name": "patch-v16-v17.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 113373,
+          "downloads": 113471,
           "size": 609,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v17-20260725215227/patch-v16-v17.db.zst.manifest.json"
@@ -11643,7 +11643,7 @@
           "id": 487060027,
           "name": "patch-v14-v16.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 113729,
+          "downloads": 113827,
           "size": 610,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v16-20260723080937/patch-v14-v16.db.zst.manifest.json"
@@ -11652,7 +11652,7 @@
           "id": 487060145,
           "name": "patch-v15-v16.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 113610,
+          "downloads": 113708,
           "size": 610,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v16-20260723080937/patch-v15-v16.db.zst.manifest.json"
@@ -11727,7 +11727,7 @@
           "id": 485446496,
           "name": "patch-v14-v15.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 113634,
+          "downloads": 113732,
           "size": 607,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v15-20260722011300/patch-v14-v15.db.zst.manifest.json"
@@ -12060,7 +12060,7 @@
           "id": 464629045,
           "name": "patch-v2-v6.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 120313,
+          "downloads": 120411,
           "size": 607,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v6-20260702173941/patch-v2-v6.db.zst.manifest.json"
@@ -12069,7 +12069,7 @@
           "id": 464629037,
           "name": "patch-v4-v6.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 120108,
+          "downloads": 120206,
           "size": 607,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v6-20260702173941/patch-v4-v6.db.zst.manifest.json"
@@ -12078,7 +12078,7 @@
           "id": 464629044,
           "name": "patch-v5-v6.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 119969,
+          "downloads": 120067,
           "size": 605,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v6-20260702173941/patch-v5-v6.db.zst.manifest.json"
@@ -12210,7 +12210,7 @@
           "id": 463214245,
           "name": "patch-v1-v5.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 120225,
+          "downloads": 120322,
           "size": 607,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v5-20260701110442/patch-v1-v5.db.zst.manifest.json"
@@ -12219,7 +12219,7 @@
           "id": 463214244,
           "name": "patch-v3-v5.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 120104,
+          "downloads": 120201,
           "size": 607,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v5-20260701110442/patch-v3-v5.db.zst.manifest.json"
@@ -12228,7 +12228,7 @@
           "id": 463214247,
           "name": "patch-v4-v5.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 120002,
+          "downloads": 120099,
           "size": 606,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v5-20260701110442/patch-v4-v5.db.zst.manifest.json"
@@ -12294,7 +12294,7 @@
           "id": 461874685,
           "name": "patch-v2-v4.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 119763,
+          "downloads": 119859,
           "size": 607,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v4-20260630045331/patch-v2-v4.db.zst.manifest.json"
@@ -12303,7 +12303,7 @@
           "id": 461874683,
           "name": "patch-v3-v4.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 119598,
+          "downloads": 119694,
           "size": 607,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v4-20260630045331/patch-v3-v4.db.zst.manifest.json"
@@ -12360,7 +12360,7 @@
           "id": 458823022,
           "name": "patch-v1-v3.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 119492,
+          "downloads": 119588,
           "size": 605,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v3-20260626155508/patch-v1-v3.db.zst.manifest.json"
@@ -12369,7 +12369,7 @@
           "id": 458823024,
           "name": "patch-v2-v3.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 119349,
+          "downloads": 119445,
           "size": 605,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v3-20260626155508/patch-v2-v3.db.zst.manifest.json"
@@ -12426,7 +12426,7 @@
           "id": 458461532,
           "name": "patch-v1-v2.db.zst.manifest.json",
           "category": "auxiliary",
-          "downloads": 119205,
+          "downloads": 119301,
           "size": 604,
           "content_type": "application/json",
           "download_url": "https://github.com/Otzaria/SeforimLibrary/releases/download/v2-20260626072852/patch-v1-v2.db.zst.manifest.json"
@@ -12708,7 +12708,7 @@
           "id": 430007471,
           "name": "otzaria-0.9.93-windows-full.exe",
           "category": "app",
-          "downloads": 2449,
+          "downloads": 2450,
           "size": 1622158710,
           "content_type": "application/octet-stream",
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.93%2B674/otzaria-0.9.93-windows-full.exe"
@@ -12777,7 +12777,7 @@
           "download_url": "https://github.com/Otzaria/otzaria/releases/download/0.9.93%2B674/otzaria-macos-full.zip"
         }
       ],
-      "downloads": 5254
+      "downloads": 5255
     },
     {
       "id": 324535615,
@@ -40538,13 +40538,13 @@
           "id": 269264835,
           "name": "otzaria-windows.zip",
           "category": "app",
-          "downloads": 27,
+          "downloads": 28,
           "size": 28375522,
           "content_type": "application/zip",
           "download_url": "https://github.com/Sivan22/otzaria/releases/download/v0.2.7-dev-dev-67/otzaria-windows.zip"
         }
       ],
-      "downloads": 75
+      "downloads": 76
     },
     {
       "id": 229247437,

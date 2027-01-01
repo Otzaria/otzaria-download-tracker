@@ -97,6 +97,10 @@
     "2026-12-30": [
       39,
       34
+    ],
+    "2026-12-31": [
+      108,
+      43
     ]
   },
   "clones": {
@@ -195,6 +199,10 @@
     "2026-12-30": [
       10,
       9
+    ],
+    "2026-12-31": [
+      6,
+      6
     ]
   },
   "referrers": {
@@ -618,13 +626,13 @@
     "2027-01-01": [
       [
         "Google",
-        118,
-        68
+        110,
+        66
       ],
       [
         "github.com",
         24,
-        19
+        20
       ],
       [
         "tora-forum.co.il",
@@ -632,12 +640,12 @@
         3
       ],
       [
-        "bvl.org.il",
-        3,
-        2
+        "Bing",
+        1,
+        1
       ],
       [
-        "Bing",
+        "bvl.org.il",
         1,
         1
       ],
@@ -1224,23 +1232,33 @@
     "2027-01-01": [
       [
         "/Sivan22/otzaria/releases",
-        111,
+        104,
         72
       ],
       [
         "/sivan22/otzaria",
-        70,
-        52
+        69,
+        50
       ],
       [
         "/Sivan22/otzaria",
-        50,
-        43
+        66,
+        45
+      ],
+      [
+        "/Sivan22/otzaria/pulls",
+        12,
+        11
       ],
       [
         "/Sivan22/otzaria/issues",
-        14,
+        12,
         8
+      ],
+      [
+        "/Sivan22/otzaria/issues/529",
+        11,
+        7
       ],
       [
         "/Sivan22/otzaria/pull/715",
@@ -1258,19 +1276,9 @@
         9
       ],
       [
-        "/Sivan22/otzaria/pulls",
-        9,
-        8
-      ],
-      [
-        "/Sivan22/otzaria/issues/529",
+        "/Sivan22/otzaria/actions",
         8,
-        5
-      ],
-      [
-        "/Sivan22/otzaria/releases/tag/v0.2.7",
-        5,
-        5
+        7
       ]
     ]
   }

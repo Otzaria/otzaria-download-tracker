@@ -453,6 +453,10 @@
     "2026-12-31": [
       1064,
       136
+    ],
+    "2027-01-01": [
+      466,
+      78
     ]
   },
   "clones": {
@@ -907,6 +911,10 @@
     "2026-12-31": [
       24204,
       486
+    ],
+    "2027-01-01": [
+      10680,
+      276
     ]
   },
   "referrers": {
@@ -4927,23 +4935,28 @@
     "2027-01-02": [
       [
         "github.com",
-        1690,
-        225
+        1660,
+        231
       ],
       [
         "otzaria.org",
-        111,
-        77
+        105,
+        74
       ],
       [
         "Google",
-        93,
-        77
+        100,
+        84
       ],
       [
         "chatgpt.com",
-        7,
-        5
+        8,
+        6
+      ],
+      [
+        "Bing",
+        4,
+        4
       ],
       [
         "rebbistoolbox.com",
@@ -4956,22 +4969,17 @@
         2
       ],
       [
+        "yahoo.com",
+        2,
+        2
+      ],
+      [
         "cr.m365copilotapp.svc.cloud.microsoft",
         2,
         1
       ],
       [
-        "Bing",
-        1,
-        1
-      ],
-      [
         "bo.enativ.com",
-        1,
-        1
-      ],
-      [
-        "claude.ai",
         1,
         1
       ]
@@ -10026,51 +10034,51 @@
       [
         "/Otzaria/otzaria/issues",
         1826,
-        99
+        102
       ],
       [
         "/Otzaria/otzaria/pulls",
-        1665,
-        80
+        1649,
+        81
       ],
       [
         "/Otzaria/otzaria",
-        468,
-        129
+        481,
+        133
       ],
       [
         "/Otzaria/otzaria/releases/tag/0.9.98.3+809",
-        242,
-        152
+        245,
+        155
       ],
       [
         "/Otzaria/otzaria/actions",
-        230,
-        51
+        240,
+        53
       ],
       [
         "/otzaria/otzaria",
-        211,
-        141
+        222,
+        145
       ],
       [
         "/Otzaria/otzaria/releases",
-        181,
-        93
+        186,
+        96
       ],
       [
         "/Otzaria/otzaria/actions/workflows/build-and-announce.yml",
-        154,
-        40
+        161,
+        41
       ],
       [
         "/Otzaria/otzaria/milestones",
-        121,
+        119,
         48
       ],
       [
         "/Otzaria/otzaria/milestone/6",
-        110,
+        105,
         29
       ]
     ]
